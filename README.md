@@ -10,7 +10,7 @@
 </div>
 
 ## About Me  
-Hi, I am **Sandeep Vashishtha**, a Software Engineer who writes code that sometimes works exactly as planned  
+Hi, I am **Sandeep Vashishtha**, a Software Engineer who writes code that always works exactly as planned  
 
 - **B.E. Computer Science and Engineering**  
 - **Open Source Contributor**
