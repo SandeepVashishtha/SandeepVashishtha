@@ -23,7 +23,7 @@ Hi, I am **Sandeep Vashishtha**, a Software Engineer who writes code that always
 
 <div align="center">
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=SandeepVashishtha&theme=dracula)
+![GitHub Streak](https://streak-stats.demolab.com?user=SandeepVashishtha&theme=dracula)
 
 <!-- <img src="https://github-readme-stats-rhythm.vercel.app/api?username=SandeepVashishtha&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1" height="150" alt="stats graph" /> -->
 
